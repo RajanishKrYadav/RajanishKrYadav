@@ -13,7 +13,8 @@ Welcome to my GitHub profile! I'm a passionate and driven developer specializing
 
 ##  About Me
 
-- I love building intelligent and responsive web apps powered by cutting-edge AI and machine learning technologies.  
+- I love building intelligent and responsive web apps powered by cutting-edge AI and machine learning technologies.
+- **Medical Chatbot**:Used LangChain to help questioning about Diabetes.  
 - **Wildfire Detection**: Leveraged deep learning to detect wildfires. 
 - **Image Captioner**: Implemented DL models for generating Image Captions.
 - **Interactive Projects**: Developed an engaging **Quiz App** (`Quiz-App`) and an **E-commerce Flipkart Clone** (using the MERN stack) as practical learning platforms.  
